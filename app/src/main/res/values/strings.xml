@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">BookkeepingDemo</string>
+    <string name="bookkeeping_title">我的记账本</string>
+    <string name="bill_name_hint">请输入内容</string>
+    <string name="bill_amount_hint">请输入金额</string>
+    <string name="add_bill">添加</string>
+    <string name="bill_list_empty">还没有账单，先添加一条吧</string>
+    <string name="bill_amount_prefix">¥%1$s</string>
+    <string name="bill_input_error">请输入内容和金额</string>
 </resources>
